@@ -1,0 +1,43 @@
+================================
+     CYBER SECURITY REPORT
+================================
+
+[1] DATE AND TIME
+Mon Nov 30 08:59:02 +06 2026
+
+[2] TERMUX USER
+u0_a369
+
+[3] HOME DIRECTORY
+/data/data/com.termux/files/home
+
+[4] ANDROID VERSION
+15
+
+[5] DEVICE KERNEL
+Linux localhost 5.10.252-android12-9-00009-gf960ed27302b-ab15212796 #1 SMP PREEMPT Wed Apr 15 15:56:05 UTC 2026 aarch64 Android
+
+[6] STORAGE INFORMATION
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/dm-48 223G  32G  191G  15% /storage/emulated/0/Android/obb
+
+[7] INSTALLED PACKAGES (FIRST 15)
+Listing...
+apt/now 2.8.1-1 aarch64 [installed,local]
+bash/now 5.2.37-2 aarch64 [installed,local]
+bzip2/now 1.0.8-6 aarch64 [installed,local]
+ca-certificates/now 1:2025.02.25 all [installed,local]
+command-not-found/now 2.4.0-68 aarch64 [installed,local]
+coreutils/now 9.6-1 aarch64 [installed,local]
+curl/now 8.12.1 aarch64 [installed,local]
+dash/now 0.5.12 aarch64 [installed,local]
+debianutils/now 5.21 aarch64 [installed,local]
+dialog/now 1.3-20240307-0 aarch64 [installed,local]
+diffutils/now 3.11 aarch64 [installed,local]
+dos2unix/now 7.5.2 aarch64 [installed,local]
+dpkg/now 1.22.6-1 aarch64 [installed,local]
+ed/now 1.21.1 aarch64 [installed,local]
+
+================================
+       SCAN COMPLETED
+================================
